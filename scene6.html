@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101314"><title>06 — Le courant | Le sous-sol</title><link rel="stylesheet" href="./assets/css/style-sous-sol.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101314"><title>06 — Le courant | Le sous-sol</title>
+  <link rel="stylesheet" href="./src/css/style-sous-sol.css"></head>
 <body>
 <main class="scene scene--courant" data-scene-number="6">
   <input class="scene-toggle" type="checkbox" id="puzzle-toggle">
@@ -11,7 +12,9 @@
   <section class="narrative">
     <p class="eyebrow">Salle électrique · Panneau principal</p><h1>Rétablir le courant</h1><p>Au bout du couloir, tout est plongé dans le noir. Le panneau électrique se trouve dans la pièce à droite. Une opération est inscrite sous les interrupteurs.</p></section>
   <div class="scene-view">
-    <img class="scene-art" src="./assets/img/scene06-electricite.jpg" alt="Panneau de disjoncteurs ouvert." draggable="false"><label class="hotspot hotspot--switch" for="puzzle-toggle" style="--x:50%;--y:52%;--w:31%;--h:64%"  data-label="Panneau électrique" aria-label="Examiner le panneau électrique"></label></div>
+    <img class="scene-art" src="./assets/img/scene06-electricite.jpg" alt="Panneau de disjoncteurs ouvert." draggable="false">
+    <label class="hotspot hotspot--switch" for="puzzle-toggle" style="--x:50%;--y:52%;--w:31%;--h:64%"  data-label="Panneau électrique" aria-label="Examiner le panneau électrique">
+    </label></div>
   <section class="panel" id="puzzle" role="region" aria-labelledby="puzzle-title"><label class="panel-close" for="puzzle-toggle" aria-label="Fermer">×</label><p class="eyebrow">Énigme 06 · Calcul électrique</p><h2 id="puzzle-title">Quelle réponse alimente le circuit ?</h2><p>Le panneau demande le résultat de cette opération :</p><p class="riddle-text">(7 − 3) × 5 = ?</p><div class="answers"><a class="game-btn" href="#puzzle">15</a><a class="game-btn" href="./scene7.html">20</a><a class="game-btn" href="#puzzle">25</a></div><details class="hint"><summary>Un petit indice</summary><p>Fais la soustraction entre parenthèses avant la multiplication.</p></details></section>
 </main>
 </body></html>
