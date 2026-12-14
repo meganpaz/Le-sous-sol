@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101314"><title>05 — Les archives | Le sous-sol</title><link rel="stylesheet" href="./assets/css/style-sous-sol.css"></head>
+<body>
+<main class="scene scene--archives" data-scene-number="5">
+  <input class="scene-toggle" type="checkbox" id="puzzle-toggle">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">S</span> Le sous-sol</div>
+      <div class="scene-count">Scène <strong>05</strong> / 08</div>
+    </header>
+    <div class="progress" style="--progress:62.5%"></div>
+  <section class="narrative">
+    <p class="eyebrow">Couloir · Archives</p>
+    <h1>Reprendre des forces</h1>
+    <p>Tu avances dans les archives du sous-sol. Le ventre vide, tu fouilles le bureau et trouves un paquet de collation marqué d’une charade.</p>
+  </section>
+  <div class="scene-view">
+    <img class="scene-art" src="./assets/img/scene05-collation.jpg" alt="Barre tendre sur un bureau." draggable="false">
+    <label class="hotspot hotspot--snack" for="puzzle-toggle" style="--x:58%;--y:75%;--w:65%;--h:36%"  data-label="Paquet sur le bureau" aria-label="Examiner le paquet de nourriture">
+      <img class="prop" src="./assets/img/collation.svg" alt="" draggable="false">
+    </label>
+  </div>
+  <section class="panel" id="puzzle" role="region" aria-labelledby="puzzle-title">
+    <label class="panel-close" for="puzzle-toggle" aria-label="Fermer">×</label>
+    <p class="eyebrow">Énigme 05 · Charade</p>
+    <h2 id="puzzle-title">Quel est le nom de la collation ?</h2>
+    <p class="riddle-text">Mon premier est une barre qui bloque le passage. Mon second est le contraire de dur. Mon tout est une collation emballée que tu peux manger.</p>
+    <form class="answer-row" action="./scene6.html" method="get">
+      <label class="visually-hidden" for("answer")>Ta réponse</label>
+      <input id("answer") name("answer") autocomplete("off") placeholder("Deux mots") pattern("(barre tendre|Barre tendre)") title("Entre barre tendre.") required>
+      <button class("game-btn") type("submit")>Répondre</button>
+    </form>
+    <details class("hint")>
+      <summary>Un petit indice</summary>
+      <p>La réponse contient le mot « barre ».</p>
+    </details>
+  </section>
+</main>
+</body></html>

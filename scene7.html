@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101314"><title>07 — L’escalier | Le sous-sol</title><link rel="stylesheet" href="./assets/css/style-sous-sol.css"></head>
+<body>
+<main class="scene scene--escalier" data-scene-number="7">
+  <input class="scene-toggle" type="checkbox" id="puzzle-toggle">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">S</span> Le sous-sol</div>
+    <div class="scene-count">Scène <strong>07</strong> / 08</div>
+  </header>
+  <div class="progress" style="--progress:87.5%"></div>
+  <section class="narrative">
+    <p class="eyebrow">Escalier · Presque dehors</p>
+    <h1>La clé oubliée</h1>
+    <p>Tu montes les marches. La porte du haut est verrouillée. Une clé brille sur un crochet, sur le mur près de la porte.</p>
+  </section>
+  <div class="scene-view">
+    <img class="scene-art" src="./assets/img/scene07-escalier.jpg" alt="Escalier en bois menant à une porte verrouillée." draggable="false">
+    <label class="hotspot hotspot--key" for="puzzle-toggle" style="--x:44%;--y:33%;--w:8%;--h:25%"  data-label="Clé sur le crochet" aria-label="Récupérer la clé sur le mur près de la porte">
+      <img class="prop" src="./assets/img/cle.svg" alt="" draggable="false">
+    </label>
+  </div>
+  <section class="panel" id="puzzle" role="region" aria-labelledby="puzzle-title">
+    <label class="panel-close" for="puzzle-toggle" aria-label="Fermer">×</label>
+    <p class="eyebrow">Énigme 07 · Fouille</p>
+    <h2 id="puzzle-title">La porte est à portée</h2>
+    <p>Tu as trouvé la clé. Elle porte une étiquette : « Pour la porte en haut des marches. »</p>
+    <p class="riddle-text">La serrure est ancienne, mais la clé correspond exactement.</p>
+    <div class="answer-row">
+      <a class="game-btn" href="./scene8.html">Utiliser la clé</a>
+    </div>
+  </section>
+</main>
+</body></html>

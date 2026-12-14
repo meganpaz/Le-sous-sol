@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101314">
+  <title>01 — La chambre | Le sous-sol</title>
+  <link rel="stylesheet" href="./assets/css/style-sous-sol.css">
+</head>
+<body>
+<main class="scene scene--chambre" data-scene-number="1">
+  <input class="scene-toggle" type="checkbox" id="puzzle-toggle">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">S</span> Le sous-sol</div>
+      <div class="scene-count">Scène <strong>01</strong> / 08</div>
+    </header>
+    <div class="progress" style="--progress:12.5%"></div>
+  <section class="narrative">
+    <p class="eyebrow">Réveil · Chambre inconnue</p>
+    <h1>La corde</h1>
+    <p>Tu ouvres les yeux, attaché au lit. La pièce est silencieuse. Sur la table de nuit, un tiroir semble entrouvert.</p></section>
+  <div class="scene-view">
+    <img class="scene-art" src="./assets/img/scene01-chambre.jpg" alt="Chambre sombre avec un lit, une corde et une table de nuit." draggable="false"><label class="hotspot hotspot--drawer" for="puzzle-toggle" style="--x:64%;--y:56%;--w:20%;--h:14%"  data-label="Table de nuit" aria-label="Ouvrir le tiroir de la table de nuit"></label></div>
+  <section class="panel" id="puzzle" role="region" aria-labelledby="puzzle-title"><label class="panel-close" for="puzzle-toggle" aria-label="Fermer">×</label><p class="eyebrow">Énigme 01 · Le couteau</p><h2 id="puzzle-title">Un outil pour te libérer</h2><p>Dans le tiroir, une devinette est gravée sur un bout de papier.</p><p class="riddle-text">« Je n’ai pas de bouche, mais je coupe. Je n’ai pas de mains, mais je tranche. Qui suis-je ? »</p><form class="answer-row" action="./scene2.html" method="get"><label class="visually-hidden" for="answer">Ta réponse</label><input id="answer" name="answer" autocomplete="off" placeholder="Écris ta réponse" pattern="(couteau|Couteau)" title="Entre le mot couteau." required><button class="game-btn" type="submit">Valider</button></form><details class="hint"><summary>Un petit indice</summary><p>Cet objet de cuisine a une lame.</p></details></section>
+</main>
+</body></html>

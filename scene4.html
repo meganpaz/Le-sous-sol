@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101314"><title>04 — La porte | Le sous-sol</title><link rel="stylesheet" href="./assets/css/style-sous-sol.css"></head>
+<body>
+<main class="scene scene--porte" data-scene-number="4">
+  <input class="scene-toggle" type="checkbox" id="puzzle-toggle">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">S</span> Le sous-sol</div>
+      <div class="scene-count">Scène <strong>04</strong> / 08</div>
+    </header>
+    <div class="progress" style="--progress:50%"></div>
+  <section class="narrative">
+    <p class="eyebrow">Chambre · Porte verrouillée</p>
+    <h1>Le code</h1>
+    <p>La lampe révèle un cadenas à combinaison sur la porte. Une note est collée sur la porte, juste à côté.</p>
+  </section>
+  <div class="scene-view">
+    <img class="scene-art" src="./assets/img/scene04-cadenas.jpg" alt="Porte ancienne munie d’un cadenas à combinaison." draggable="false">
+    <label class="hotspot hotspot--note" for="puzzle-toggle" style="--x:24%;--y:32%;--w:16%;--h:29%"  data-label="Note sur la porte" aria-label="Lire la formule sur la porte">
+      <img class="prop" src="./assets/img/note.svg" alt="" draggable="false">
+    </label>
+    <label class="hotspot hotspot--lock" for="puzzle-toggle" style="--x:68%;--y:53%;--w:24%;--h:55%"  data-label="Cadenas" aria-label="Examiner le cadenas">
+      <img class="prop" src="./assets/img/cadenas.svg" alt="" draggable="false">
+    </label>
+  </div>
+  <section class="panel" id="puzzle" role="region" aria-labelledby="puzzle-title">
+    <label class="panel-close" for="puzzle-toggle" aria-label="Fermer">×</label>
+    <p class="eyebrow">Énigme 04 · Calcul</p>
+    <h2 id="puzzle-title">Résous la formule</h2>
+    <p>Le cadenas attend le résultat :</p>
+    <p class="riddle-text">2 × (3 + 4) = ?</p>
+    <form class="answer-row" action="./scene5.html" method="get">
+      <label class="visually-hidden" for="answer">Code à entrer</label>
+      <input id="answer" name="answer" inputmode="numeric" autocomplete="off" placeholder="Résultat" pattern="14" title="Entre le résultat exact." required>
+      <button class("game-btn") type("submit")>Déverrouiller</button>
+    </form>
+    <details class("hint")>
+      <summary>Un petit indice</summary>
+      <p>Calcule d’abord ce qui est entre parenthèses.</p>
+    </details>
+  </section>
+</main>
+</body></html>

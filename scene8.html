@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101314"><title>08 — L’alarme | Le sous-sol</title><link rel="stylesheet" href="./assets/css/style-sous-sol.css"></head>
+<body>
+<main class="scene scene--alarme" data-scene-number="8">
+  <input class="scene-toggle" type="checkbox" id="puzzle-toggle">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">S</span> Le sous-sol</div>
+    <div class="scene-count">Scène <strong>08</strong> / 08</div>
+  </header>
+  <div class="progress" style="--progress:100%"></div>
+  <section class="narrative">
+    <p class="eyebrow">Rez-de-chaussée · Dernier obstacle</p>
+    <h1>L’alarme</h1>
+    <p>Tu as atteint la porte d’entrée, mais un boîtier d’alarme bloque la sortie. L’écran clignote et affiche une suite de nombres.</p>
+  </section>
+  <div class="scene-view">
+    <img class="scene-art" src="./assets/img/scene08-alarme.jpg" alt="Porte d’entrée et clavier d’alarme mural." draggable="false">
+    <label class="hotspot hotspot--alarm" for="puzzle-toggle" style="--x:86%;--y:38%;--w:20%;--h:56%"  data-label="Boîtier d’alarme" aria-label="Examiner le boîtier d’alarme"></label>
+  </div>
+  <section class="panel" id="puzzle" role="region" aria-labelledby="puzzle-title">
+    <label class="panel-close" for="puzzle-toggle" aria-label="Fermer">×</label>
+    <p class="eyebrow">Énigme 08 · Dernière suite</p>
+    <h2 id="puzzle-title">Trouve le prochain nombre</h2>
+    <p class="riddle-text">5 · 10 · 20 · 40 · ?</p>
+    <form class="answer-row" action="./victoire.html" method="get">
+      <label class="visually-hidden" for="answer">Code de désactivation</label>
+      <input id="answer" name="answer" inputmode="numeric" autocomplete="off" placeholder="Le nombre suivant" pattern="80" title="Entre le bon nombre." required>
+      <button class="game-btn" type="submit">Désactiver</button>
+    </form>
+    <details class="hint">
+      <summary>Un petit indice</summary>
+      <p>Chaque nombre est le double du précédent.</p>
+    </details>
+  </section>
+</main>
+</body></html>

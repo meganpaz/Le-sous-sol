@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101314"><title>02 — Les premiers soins | Le sous-sol</title><link rel="stylesheet" href="./assets/css/style-sous-sol.css"></head>
+<body>
+<main class="scene scene--trousse" data-scene-number="2">
+  <input class="scene-toggle" type="checkbox" id="puzzle-toggle">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">S</span> Le sous-sol</div>
+    <div class="scene-count">Scène <strong>02</strong> / 08</div>
+  </header>
+  <div class="progress" style="--progress:25%"></div>
+  <section class="narrative">
+    <p class="eyebrow">Chambre · Sous le lit</p>
+    <h1>Soigner la blessure</h1>
+    <p>Tu es libre, mais ta jambe saigne. Une trousse de premiers soins est coincée sous le lit. Son verrou réclame un code.</p>
+  </section>
+  <div class="scene-view">
+    <img class="scene-art" src="./assets/img/scene02-trousse.jpg" alt="Trousse de secours rouge verrouillée sous le lit." draggable="false">
+    <label class="hotspot hotspot--kit" for="puzzle-toggle" style="--x:52%;--y:65%;--w:57%;--h:48%"  data-label="Trousse verrouillée" aria-label="Examiner la trousse de premiers soins"></label>
+  </div>
+  <section class="panel" id="puzzle" role="region" aria-labelledby="puzzle-title">
+    <label class="panel-close" for="puzzle-toggle" aria-label="Fermer">×</label>
+    <p class="eyebrow">Énigme 02 · Suite logique</p>
+    <h2 id="puzzle-title">Quel nombre manque ?</h2>
+    <p>Une étiquette sur la trousse indique cette suite :</p>
+    <p class="riddle-text">3 · 6 · 12 · 24 · ?</p>
+    <div class="answers">
+      <a class="game-btn" href="#puzzle">36</a>
+      <a class="game-btn" href="./scene3.html">48</a>
+      <a class="game-btn" href="#puzzle">96</a>
+    </div>
+    <details class="hint">
+      <summary>Un petit indice</summary>
+      <p>À chaque étape, le nombre est multiplié par deux.</p>
+    </details>
+  </section>
+</main>
+</body></html>

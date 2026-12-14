@@ -1,0 +1,12 @@
+LE SOUS-SOL — Jeu d’évasion HTML
+
+1. Décompressez entièrement le fichier ZIP.
+2. Ouvrez index.html avec Chrome, Edge, Firefox ou Safari.
+3. Cliquez sur « Entrer dans le jeu », puis sur les repères lumineux.
+
+Aucune installation, aucun serveur et aucune connexion Internet ne sont nécessaires.
+Le jeu comporte les huit énigmes d’origine et un écran de victoire.
+
+Organisation : index.html, scene1.html à scene8.html, victoire.html ; assets/css, assets/js, assets/img.
+Les éléments ajoutés (piles, note et clé) sont des fichiers SVG indépendants, positionnés sur les décors.
+Les décors 2 à 8 sont provisoires (960 × 540). L’écran de victoire réutilise l’illustration extérieure du modèle d’origine.
